@@ -1,0 +1,17 @@
+[project]
+name = "filings-analyst"
+version = "0.1.0"
+description = "Multi-agent RAG system that answers questions on SEC 10-K and 10-Q filings with verified citations."
+readme = "README.md"
+authors = [
+    { name = "Loizidis Vasileios", email = "loizidisvasileios@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+filings-analyst = "filings_analyst:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
