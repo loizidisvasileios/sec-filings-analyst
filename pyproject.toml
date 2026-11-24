@@ -7,7 +7,10 @@ authors = [
     { name = "Loizidis Vasileios", email = "loizidisvasileios@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "edgartools>=6.3.0",
+    "httpx2>=2.16.2",
+]
 
 [project.scripts]
 filings-analyst = "filings_analyst:main"
@@ -15,3 +18,11 @@ filings-analyst = "filings_analyst:main"
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
