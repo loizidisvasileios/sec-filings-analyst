@@ -7,7 +7,7 @@ Multi-agent RAG system that answers questions on SEC 10-K and 10-Q filings with 
 - **Knowledge base:** 72 filings (10-K and 10-Q, HTML from EDGAR) referenced by FinanceBench, plus 10-20 extra 10-Ks of the same companies.
 - **Structured data:** SEC XBRL company facts.
 - **Evaluation only:** 127 FinanceBench questions (31 companies) and 60 custom questions.
-- A pilot on 5 filings decides between HTML and PDF. HTML is kept if at least 95% of the evidence can be located.
+- A pilot on 5 filings chose HTML: all 14 evidence passages were located (`notebooks/01_pilot.ipynb`).
 
 ## Architecture
 
