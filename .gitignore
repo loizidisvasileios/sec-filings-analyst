@@ -17,3 +17,5 @@ qdrant_storage/
 # Personal files
 CLAUDE.md
 .vscode/
+
+docs/DESIGN.md
