@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from filings-analyst!")
+"""Multi-agent RAG over SEC 10-K and 10-Q filings."""

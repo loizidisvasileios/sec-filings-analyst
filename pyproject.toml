@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-filings-analyst = "filings_analyst:main"
+filings-analyst = "filings_analyst.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]

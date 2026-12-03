@@ -32,8 +32,9 @@ Requires [uv](https://docs.astral.sh/uv/) and Docker.
 
 ```bash
 uv sync
-cp .env.example .env        # then fill in your values
+cp .env.example .env       
 uv run python evaluation/download_financebench.py
+uv run --env-file .env filings-analyst ingest   # SEC filings listed in corpus/filings.csv
 docker compose up -d        # Qdrant
 ```
 
